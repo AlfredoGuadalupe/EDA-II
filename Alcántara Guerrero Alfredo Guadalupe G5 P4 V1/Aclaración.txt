@@ -1,0 +1,7 @@
+Para el profesor:
+La carpeta llamada Arboles es el projecto creado en NetBeans para la practica, cada archivo 
+.java que cree para los ejercicios solicitados están dentro de ella cada ejercicio está 
+cometado para que un ejercicio anterior interfiriera con la ejecución del siguiente.
+Hasta luego
+--
+Alcántara 

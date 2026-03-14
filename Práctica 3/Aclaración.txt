@@ -1,0 +1,9 @@
+Para el profesor:
+Para facilitar la revisión de los programas, dentro de la carpetas Ejercicios del 0 al 2
+estan los archivos .c y .h que nesecité para resolver dichos ejercicios. La carpeta llamada
+Merge es la carpeta del proyecto en java para el ejercicio 3 con las modificaciones que se
+pidieron.
+
+Hasta luego
+--
+Alcántara 

@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes","u":"allclasses-index.html"},{"p":"mezcla","l":"Archivos"},{"p":"mezcla","l":"mezclaE"}];updateSearchResults();

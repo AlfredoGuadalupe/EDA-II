@@ -1,0 +1,9 @@
+Para el profesor:
+Para facilitar la revisión de los programas, dentro de la carpeta Practica6AlcantaraAlfredo se
+encuentra el proyecto en NetBeans elaborado durante la práctica las instrucciones agregadas en 
+cada ejercicio se encuentran separadas por comentarios, la mayoria de os ejercicio los deje
+comentados para poder hacer las ejecuciones de cada ejercicio sin que el anterior se ejecutara
+al mismo tiempo por lo cual el ejercicio 6 es el único que no aparece comentado.
+Hasta luego
+--
+Alcántara 

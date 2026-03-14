@@ -1,0 +1,9 @@
+Para el profesor:
+Para facilitar la revisión de los programas, dentro de las carpetas estan los archivos .c
+y .h que nesecité para resolver los ejercicios. Debido a la modificación necesaria para el 
+ejercicio 3, en la carpeta homonima se ecuentran los archivos modificados con su main corres-
+pondiente.
+
+Hasta luego
+--
+Alcántara 

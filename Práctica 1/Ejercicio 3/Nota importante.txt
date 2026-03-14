@@ -1,0 +1,7 @@
+Para el profesor:
+Para que el programa funcione correctamente se debe crear un nuevo proyecto
+con todos los archivos .c y .h de esta carpeta.
+
+Hasta luego
+--
+Alcántara 
